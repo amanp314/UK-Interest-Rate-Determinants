@@ -24,7 +24,7 @@ All statistical analysis and visualisations were performed using **R**.
 
 The complete analysis, figures, regression outputs, and discussion are contained in the research report:
 
-`report/interest_rate_determinants_report.pdf`
+`uk-interest-rate-determinants/Analysis of Interest Rate Determinants.pdf`
 
 ## Tools
 
